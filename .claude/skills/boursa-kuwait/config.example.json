@@ -1,0 +1,31 @@
+{
+  "open": "09:00",
+  "continuous_close": "12:30",
+  "close": "12:40",
+  "trading_days": [
+    6,
+    0,
+    1,
+    2,
+    3
+  ],
+  "holidays": [],
+  "no_entries_after": "12:15",
+  "or_minutes": 15,
+  "tick_table": [
+    [
+      0,
+      0.1
+    ],
+    [
+      100,
+      1.0
+    ]
+  ],
+  "capital_kwd": 10000.0,
+  "max_loss_kwd": 50.0,
+  "position_cap_pct": 25.0,
+  "cash_buffer_pct": 10.0,
+  "lot": 1,
+  "fee_pct": 0.0
+}
